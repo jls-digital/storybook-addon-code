@@ -18,6 +18,8 @@ code you want. It's mostly a wrapper for
 | 2.0.0  | Migrate to support Storybook v9 |
 | 1.0.0  | Initial release |
 
+Tested with Storybook 10.1 to 11.1.
+
 ## Installation
 
 1. `npm install --save-dev @jls-digital/storybook-addon-code`
